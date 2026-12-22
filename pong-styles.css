@@ -9,10 +9,12 @@ body {
   margin: 0;
 }
 #game {
-  margin: 4px;
+  margin: 0;
   border: 5px solid black;
-  left: 0;
   position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
   background-image: url("liminal.jpeg");
   background-size: cover;
 }
